@@ -10,7 +10,7 @@ const translations = {
   "EN": "English",
   "Restaurant": "مطعم",
   "About Us": "من نحن",
-  "Our": "نحن",
+  "Our": "",
   "Story": "قصتنا",
   "Good Food. Great Moments.": "طعام شهي.. ولحظات رائعة",
   "Good Food,": "طعام شهي،",
